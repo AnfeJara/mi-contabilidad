@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399888700886",
+    "project_id": "mi-contabilidad-b3677",
+    "storage_bucket": "mi-contabilidad-b3677.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399888700886:android:973e99f6cf0126e1960077",
+        "android_client_info": {
+          "package_name": "com.anfe5.mi_contabilidad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuRHnDceXWlmfbDu5HjKvaDTnTF4toDps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
