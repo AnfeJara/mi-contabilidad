@@ -1,4 +1,4 @@
-# Mi Contabilidad 💰
+# Mi Contabilidad
 
 App móvil de control de finanzas personales desarrollada en Flutter con Firebase como backend. Permite registrar ingresos, gastos y deudas, visualizar el balance mensual y llevar un seguimiento del presupuesto por categoría.
 
